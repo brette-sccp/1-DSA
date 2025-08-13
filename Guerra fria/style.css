@@ -1,0 +1,33 @@
+body{
+    background-color: beige;
+}
+#guerra{ 
+    width:700px;
+    display:block;
+    margin:0 auto;
+}
+h1{
+    color: rgb(0, 200, 255);
+    text-align: center;
+    font-size: 60px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+p{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+}
+h2{
+    color: black;
+    text-align: center;
+    font-size: 60px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+h3{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font: size 20px;
+}
+#mao{
+    width: 700px;
+    display: block;
+    margin:0 auto;
+}
