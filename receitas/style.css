@@ -1,0 +1,10 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.cabecalho{
+    background-color: rgb(253, 205, 148);
+    text-align: center;
+    padding: 20px;
+    color: rgb(145, 105, 4);
+}
